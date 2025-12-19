@@ -22,6 +22,6 @@ const students = [
 // Recupera la classe dello studente 'Marco Lanci'
 // Risultato: '3C'
 
-const student= students.find(student=>{ return (student.id===1)})
+const student= students.find(student=>{ return (student.name==='Marco Lanci')})
 
 console.log(student.class)
